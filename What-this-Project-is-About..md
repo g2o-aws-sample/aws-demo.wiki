@@ -1,0 +1,1 @@
+This project is to have a process created that will show users how to deploy apps thru  AWS automation. Once completed we will have the ability to demo to users how to go about setting up a AWS system and creating both a front end and backend deployment in an automated fashion.
